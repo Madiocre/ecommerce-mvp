@@ -6,11 +6,9 @@ const connectDB = async () => {
     // Use Atlas URI if available, otherwise local fallback
     const mongoURI = process.env.MONGODB_ATLAS_URI || 
                      process.env.MONGODB_LOCAL_URI || 
-                     'mongodb://localhost:27017/ecommerce';
+                     'mongodb://0.0.0.0/ecommerce';
     
     const conn = await mongoose.connect(mongoURI, {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
       serverSelectionTimeoutMS: 5000, // Timeout after 5s
       socketTimeoutMS: 45000, // Close sockets after 45s inactivity
     });

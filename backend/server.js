@@ -26,6 +26,7 @@ const corsOptions = {
       'http://127.0.0.1:3000',
       'http://localhost:5500',
       'http://127.0.0.1:5500',
+      'http://127.0.0.1:8000/',
       // Add your frontend deployment URLs here
     ];
     
@@ -83,7 +84,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // ========== ERROR HANDLING ==========
 // 404 handler for API routes
-app.use('/api/*', (req, res) => {
+app.use('/api/*splat', (req, res) => {
   res.status(404).json({
     success: false,
     error: 'API endpoint not found'
@@ -91,7 +92,7 @@ app.use('/api/*', (req, res) => {
 });
 
 // 404 handler for frontend - serve index.html for SPA routing
-app.get('*', (req, res) => {
+app.get('*splat', (req, res) => {
   res.sendFile(path.join(frontendPath, 'index.html'));
 });
 

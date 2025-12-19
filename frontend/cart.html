@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - E-Commerce Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="/index.html" class="logo">
+                <i class="fas fa-store"></i> E-Shop
+            </a>
+            
+            <div class="nav-links">
+                <a href="/index.html" class="nav-link">Home</a>
+                <a href="/cart.html" class="nav-link active cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count hidden">0</span>
+                </a>
+                
+                <!-- Guest Links -->
+                <div id="auth-links" class="flex gap-2">
+                    <a href="/login.html" class="btn btn-small btn-outline">Login</a>
+                    <a href="/register.html" class="btn btn-small">Register</a>
+                </div>
+                
+                <!-- User Links -->
+                <div id="user-info" class="user-info hidden">
+                    <span>Welcome, <span id="user-name"></span></span>
+                    <button id="logout-btn" class="btn-logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <header class="mt-8 mb-6">
+            <h1 style="font-size: 2rem; font-weight: bold; color: #1f2937;">
+                Your Shopping Cart
+            </h1>
+            <p style="color: #6b7280; margin-top: 0.5rem;">
+                Review your items and proceed to checkout
+            </p>
+        </header>
+
+        <div id="cart-container">
+            <!-- Cart items will be loaded here by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: white; padding: 2rem; margin-top: 4rem; border-top: 1px solid #e5e7eb;">
+        <div class="container" style="text-align: center; color: #6b7280;">
+            <p>&copy; 2024 E-Commerce Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
